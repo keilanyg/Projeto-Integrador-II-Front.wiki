@@ -16,17 +16,11 @@ Realizar Devolução: Criar e editar registro de devolução de livros que foram
 
 Manter Categoria: Criação, edição e exclusão do item citado.
 
-Avaliação do livro;
-
-Pesquisar por título de acordo com a instituição;
-
 Pesquisar por categoria;
-
-Vê informações da instituição.
 
 Autenticação: Efetuar login de usuários
 
-Registro de Movimentação: como, empréstimo e devolução de obras.
+Registro de Movimentação como: empréstimo e devolução de obras.
 
 ### 2. Requisitos funcionais( Caso de Uso ):
 
