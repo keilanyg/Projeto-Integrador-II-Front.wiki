@@ -56,24 +56,6 @@ Uma aplicação desenvolvida neste modelo apresenta várias vantagens, dentre el
 
 ![13](https://github.com/keilanyg/Projeto-Integrador-II-Front/assets/112432902/3550d268-494b-4204-ad02-84f25120a793)
 
-### 7- Algumas tabelas de Endpoints:
-
-Livros
-
-![14](https://github.com/keilanyg/Projeto-Integrador-II-Front/assets/112432902/81d8c8bf-9433-4843-a534-ce249bbe04e2)
-
-Empréstimos
-
-![15](https://github.com/keilanyg/Projeto-Integrador-II-Front/assets/112432902/0ced41ff-c58a-429b-866a-d057b99dca6b)
-
-Categoria/Editora/Autor
-
-![16](https://github.com/keilanyg/Projeto-Integrador-II-Front/assets/112432902/3dc99f6d-b1be-4dd7-a43e-195493ba1840)
-
-Login
-
-![17](https://github.com/keilanyg/Projeto-Integrador-II-Front/assets/112432902/4b3beae3-2435-4db7-a5d9-13b0f39f68a9)
-
-### 8- Modelo Lógico
+### 7 - Modelo Lógico
 
 ![Banco](https://github.com/keilanyg/Projeto-Integrador-II-Front/assets/112432902/903c29bc-4120-4ed0-a64d-e40ec283a7ea)
