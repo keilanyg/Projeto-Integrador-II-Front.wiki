@@ -2,17 +2,11 @@
 
 Manter Livro : Criação, edição e exclusão do item citado.
 
-Realizar Empréstimo: Criação e edição do item citado.
-
-Realizar Devolução: Criar e editar registro de devolução de livros que foram emprestados, para constar no sistema.
-
 Manter Categoria: Criação, edição e exclusão do item citado.
 
 Pesquisar por categoria;
 
 Autenticação: Efetuar login de usuários
-
-Registro de Movimentação como: empréstimo e devolução de obras.
 
 ### 2. Requisitos funcionais( Caso de Uso ):
 
@@ -35,7 +29,7 @@ Registro de Movimentação como: empréstimo e devolução de obras.
 ### 4. Processo de Software - Desenvolvimento Incremental
 O Processo de Desenvolvimento Incremental foi escolhido pois o sistema está sendo desenvolvido em partes menores, onde elas são entregues por etapas, e a cada etapa será acrescentado ou aprimorado uma nova funcionalidade.
 
-### 5. Arquitetura de Software -  Arquitetura baseadas em multicamadas
+### 5. Arquitetura de Software -  Arquitetura baseadas em camadas
 Foi utilizada pois ela usa a interface para executar seus procedimentos, o que torna o sistema independente de localização, podendo estar tanto na mesma máquina como em máquinas separadas. A aplicação pode ser dividida por partes, cada uma responsável por determinadas funções. 
 Uma aplicação desenvolvida neste modelo apresenta várias vantagens, dentre elas pode-se destacar a modularização, a facilidade de redistribuição, a economia de conexões no servidor e a escalabilidade.
 
